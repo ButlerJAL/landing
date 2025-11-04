@@ -1,0 +1,30 @@
+.card img {
+  height: 100px;
+}
+
+.card p {
+  opacity: .5;
+}
+
+.card {
+  width: 200px;
+  border-radius: 3px;
+  box-shadow: 0 0 5px rgb(230,230,230);
+  text-align: center;
+  padding: 20px;
+  border: 1px solid rgb(230,230,230);
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: clamp(15px, 3vw, 30px);
+  flex-wrap: nowrap;
+}
+
+@media(max-width: 850px) {
+  .cards {
+    align-items: center;
+    flex-direction: column;
+  }
+}
